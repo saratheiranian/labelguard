@@ -291,12 +291,12 @@ labelguard/
 ├── fraud.py             # Behavioral features, rules, Isolation Forest
 ├── routing.py           # Skill-based routing with adaptive stopping
 ├── dashboard.py         # Streamlit dashboard
-├── docs/                # Screenshots used in this README
+├── docs/                # Charts used in this README
 ├── requirements.txt
 └── README.md
 ```
 
-Generated CSV files are excluded from version control and recreated by running the pipeline.
+The main generated CSV files are included so the results can be inspected straight away. Running the pipeline recreates them all, including `routing_results.csv`, which the dashboard also needs.
 
 ---
 
